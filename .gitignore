@@ -1,0 +1,27 @@
+
+# Executables
+*.exe
+*.dll
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+*.log
+
+# Build directories
+build/
+bin/
+obj/
+
+# IDE files
+.vscode/
+.idea/
+*.dev
+
+# Temporary files
+*.tmp
+*.bak
