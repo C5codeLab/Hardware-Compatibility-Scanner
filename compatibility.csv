@@ -1,4 +1,16 @@
-
-LaptopModel,BatteryModel,Compatible
-LENOVO IDEAPAD EXAMPLE,L17M3P52,true
-LENOVO IDEAPAD EXAMPLE,BATTERY-EXAMPLE-02,false
+Component,ComputerModel,CandidateModel,Compatible,Notes
+# Component: ram | cpu | gpu | storage | battery | motherboard | network
+# ComputerModel: what WMI reports for Win32_ComputerSystem.Model (e.g. 20354)
+# CandidateModel: exact part number typed by user
+# Compatible: TRUE or FALSE
+# Lines starting with # are ignored
+#
+# Only add VERIFIED records here. Do not paste guesses.
+#
+# Example records (commented out — enable after verifying):
+# cpu,20354,Intel Core i7-5500U,TRUE,Verified by owner
+# gpu,20354,NVIDIA GeForce 840M,TRUE,Verified by owner
+# storage,20354,Samsung 860 EVO 500GB,TRUE,2.5-inch SATA
+# battery,20354,Lenovo L12M4E01,TRUE,Verified part number
+# motherboard,20354,Lenovo 20354,TRUE,Verified board model
+# network,20354,Intel Dual Band Wireless-AC 3160,TRUE,Verified adapter
