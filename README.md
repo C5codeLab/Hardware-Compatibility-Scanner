@@ -722,7 +722,7 @@ See [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  Developed by <a href="https://github.com/M5CodeLab">M5CodeLab</a>
+  Developed by <a href="https://github.com/C5codeLab">C5codeLab</a>
 </p>
 
 <p align="center">
